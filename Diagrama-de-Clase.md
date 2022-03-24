@@ -1,0 +1,1 @@
+![](https://github.com/cnsacramento/proyecto_Akebia/blob/main/Imagenes/Akebia_Clases.drawio.png)
