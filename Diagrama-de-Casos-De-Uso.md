@@ -9,10 +9,10 @@ Alberto Hernández Medina & Christian Novo Sacramento 22/03/22
 
 ## **ÍNDICE**
 
-_1.- Introducción_
-_2.- Descripción_
-_3.- Especificación de actores_
-_4.- Especificación de casos de Uso_
+1. _Introducción_
+2. _Descripción_
+3. _Especificación de actores_
+4. _Especificación de casos de Uso_
 
 ## **Introducción**
 
