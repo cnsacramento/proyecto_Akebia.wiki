@@ -1,3 +1,5 @@
+<div align="justify">
+
 # Portada
 Texto
 # Índice
@@ -20,3 +22,5 @@ Texto
 Texto
 # La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
 Texto
+
+</div>
