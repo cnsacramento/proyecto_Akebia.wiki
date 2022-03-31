@@ -1,3 +1,5 @@
+<div align="justify">
+
 # Introducción
 Texto
 # Instalación del sistema
@@ -10,3 +12,5 @@ Texto
 Texto
 # Manual de Referencia
 Texto
+
+</div>
