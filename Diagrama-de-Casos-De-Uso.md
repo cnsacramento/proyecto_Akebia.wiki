@@ -1,3 +1,5 @@
+<div align="justify">
+
 Alberto Hernández Medina & Christian Novo Sacramento 22/03/22
 
 # Akebia - Casos de Uso
@@ -375,3 +377,4 @@ En este documento se realiza el análisis de los distintos actores que intervien
 |**Notas**||
 |**Autor**|*Alberto y Christian*|
 |**Fecha**|19/03/2022|
+</div>
